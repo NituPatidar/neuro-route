@@ -1,0 +1,141 @@
+{
+  "mode": "offline_mock",
+  "health": 200,
+  "cases": {
+    "routine": {
+      "http": 200,
+      "route": [
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "The capital of Japan is Tokyo."
+    },
+    "percentage": {
+      "http": 200,
+      "route": [
+        "calculator",
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "360"
+    },
+    "average": {
+      "http": 200,
+      "route": [
+        "calculator",
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "The average is 20."
+    },
+    "interest": {
+      "http": 200,
+      "route": [
+        "calculator",
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "Compound interest: 6152.02. Final amount: 106152.02.\n\nCalculation working\nFormula: A = P × (1 + r/n)^(n × t); interest = A − P.\nSubstitution: A = 100000.0 * (1 + 0.12/12)^(12 * 0.5) = 106,152.02.\nInterest: 106,152.02 − 100,000.00 = 6,152.02."
+    },
+    "retrieval": {
+      "http": 200,
+      "route": [
+        "rag_pipeline",
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "Project Orion launches on 18 May and is led by Ada Chen."
+    },
+    "architecture": {
+      "http": 200,
+      "route": [
+        "advanced_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "Use a local document index, access-controlled retrieval and a budget for external processing."
+    },
+    "syllogism": {
+      "http": 200,
+      "route": [
+        "fast_llm",
+        "verifier",
+        "advanced_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 1,
+      "answer": "The syllogism is invalid. Sharing a broader class does not imply the narrower conclusion."
+    },
+    "roots": {
+      "http": 200,
+      "route": [
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 0,
+      "answer": "The roots are 0 and 1."
+    },
+    "provider_recovery": {
+      "http": 200,
+      "route": [
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "passed",
+      "decision": "successful_completion",
+      "escalations": 1,
+      "answer": "Use a local document index, access-controlled retrieval and a budget for external processing."
+    },
+    "verifier_timeout": {
+      "http": 200,
+      "route": [
+        "fast_llm",
+        "verifier"
+      ],
+      "verification": "partial",
+      "decision": "operational_verification_failure",
+      "escalations": 0,
+      "answer": "Use a local document index, access-controlled retrieval and a budget for external processing.\n\n[Uncertainty Notice: Verification status is 'partial' (confidence=0.57); full reliability could not be confirmed.]"
+    },
+    "missing": {
+      "http": 502,
+      "route": [],
+      "verification": "failed",
+      "decision": "missing_attachment",
+      "escalations": 0,
+      "answer": ""
+    }
+  },
+  "scripted_correction_comparison": {
+    "scenario": "Scripted invalid syllogism. Both paths receive the same weak first answer.",
+    "fixed": {
+      "status": "failed",
+      "stop": "no_correct_answer"
+    },
+    "adaptive": {
+      "verification": "passed",
+      "escalations": 1
+    }
+  }
+}

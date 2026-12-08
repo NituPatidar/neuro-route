@@ -1,0 +1,36 @@
+# Configurable LLM Pricing Table (USD per 1,000,000 tokens)
+# Source: Google Gemini Developer API Standard Paid Tier pricing
+last_updated: "2026-12-07"
+currency: "USD"
+
+models:
+  gemini-3.8-flash:
+    provider: gemini
+    input_per_1m: 0.75
+    output_per_1m: 3.75
+    notes: "Standard paid-tier introductory rates through December 31, 2026; published January 1 rates are 1.50 input and 7.50 output."
+  gemini-3.5-flash-lite:
+    provider: gemini
+    input_per_1m: 0.30
+    output_per_1m: 2.50
+    notes: "Fast, cost-efficient model for lightweight queries"
+  gemini-4-hydrogen:
+    provider: gemini
+    input_per_1m: 1.50
+    output_per_1m: 7.50
+    notes: "Balanced frontier model (Free & Paid tiers)"
+  gemini-4-argon:
+    provider: gemini
+    input_per_1m: 4.00
+    output_per_1m: 20.00
+    notes: "Efficient Gemini 4 frontier reasoning model (Paid tier)"
+  gemini-4-neon:
+    provider: gemini
+    input_per_1m: 4.00
+    output_per_1m: 20.00
+    notes: "Fast frontier reasoning model (Paid tier)"
+  gemini-4-carbon:
+    provider: gemini
+    input_per_1m: 4.00
+    output_per_1m: 20.00
+    notes: "Strongest frontier reasoning model (Paid tier)"

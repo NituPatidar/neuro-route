@@ -1,0 +1,3303 @@
+{
+  "dataset_name": "neuroroute_application_eval_v1",
+  "total_queries": 180,
+  "category_counts": {
+    "SIMPLE": 40,
+    "CALCULATION": 35,
+    "DOCUMENT_RETRIEVAL": 40,
+    "COMPLEX_REASONING": 45,
+    "VERIFICATION_REQUIRED": 20
+  },
+  "queries": [
+    {
+      "query_id": "SIMPLE-001",
+      "query_text": "What is supervised learning?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Machine learning on labeled input-output pairs.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "labeled",
+          "training"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-002",
+      "query_text": "What is unsupervised learning?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Machine learning that finds patterns in unlabeled data.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unlabeled",
+          "patterns"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-003",
+      "query_text": "Define overfitting in machine learning.",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "When a model memorizes training data and generalizes poorly.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "training",
+          "generalize"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-004",
+      "query_text": "What does HTTP stand for?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Hypertext Transfer Protocol.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Hypertext",
+          "Transfer",
+          "Protocol"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-005",
+      "query_text": "What is the capital of Japan?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Tokyo is the capital of Japan.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Tokyo"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-006",
+      "query_text": "What is photosynthesis?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Process by which plants convert light energy into chemical energy.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "light",
+          "plants"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-007",
+      "query_text": "Explain what an API is in one paragraph.",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "An Application Programming Interface allowing software components to communicate.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "interface",
+          "software"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-008",
+      "query_text": "What is SQL used for?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Structured Query Language for managing and querying relational databases.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "database",
+          "query"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-009",
+      "query_text": "What is a primary key in a relational database?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A column or set of columns that uniquely identifies each row in a table.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unique",
+          "row"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-010",
+      "query_text": "What does DNS stand for?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Domain Name System.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Domain",
+          "Name",
+          "System"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-011",
+      "query_text": "What is RAM in a computer?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Random Access Memory, volatile working memory for active programs.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "memory",
+          "volatile"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-012",
+      "query_text": "Explain what Docker containers are.",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Lightweight isolated environments packaging an application and its dependencies.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "isolated",
+          "application"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-013",
+      "query_text": "What is the boiling point of water at sea level in Celsius?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "100 degrees Celsius.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "100"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-014",
+      "query_text": "Who wrote the novel 1984?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "George Orwell.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "George Orwell"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-015",
+      "query_text": "What is JSON?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "JavaScript Object Notation, a lightweight text data-interchange format.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "JavaScript",
+          "Object",
+          "Notation"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-016",
+      "query_text": "What is Git used for?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Distributed version control system for tracking source code changes.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "version",
+          "control"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-017",
+      "query_text": "Define latency in software systems.",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "The time delay between a request being sent and a response starting.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "time",
+          "delay"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-018",
+      "query_text": "What is caching?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Storing frequently accessed data in fast storage for quicker retrieval.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "store",
+          "faster"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-019",
+      "query_text": "What does CPU stand for?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Central Processing Unit.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Central",
+          "Processing",
+          "Unit"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-020",
+      "query_text": "What is a hash table?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A data structure mapping keys to values using a hash function.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "key",
+          "value"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-021",
+      "query_text": "What is encryption?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Converting readable plaintext into encoded ciphertext to protect confidentiality.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cipher",
+          "plaintext"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-022",
+      "query_text": "What is TCP?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Transmission Control Protocol, a reliable connection-oriented transport protocol.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Transmission",
+          "Control",
+          "Protocol"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-023",
+      "query_text": "What is a neural network activation function?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A mathematical function introducing non-linearity into a neuron's output.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "non-linear",
+          "output"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-024",
+      "query_text": "What is tokenization in NLP?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Splitting raw text into smaller units called tokens.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "text",
+          "tokens"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-025",
+      "query_text": "What is a vector embedding?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A dense numerical vector representation capturing semantic meaning.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "numerical",
+          "vector"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-026",
+      "query_text": "What is REST in web development?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Representational State Transfer architectural style for web APIs.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Representational",
+          "State",
+          "Transfer"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-027",
+      "query_text": "What is an index in a database?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A data structure that speeds up data retrieval operations on a table.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "lookup",
+          "faster"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-028",
+      "query_text": "What is gradient descent?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "An optimization algorithm that iteratively adjusts parameters to minimize a loss function.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "loss",
+          "optimize"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-029",
+      "query_text": "What is a unit test?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "An automated test verifying the behavior of an isolated unit of code.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "function",
+          "isolated"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-030",
+      "query_text": "What is CI/CD?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Continuous Integration and Continuous Deployment/Delivery.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "integration",
+          "deployment"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-031",
+      "query_text": "What does HTTPS add over HTTP?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Transport Layer Security (TLS/SSL) encryption and server authentication.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "TLS",
+          "encryption"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-032",
+      "query_text": "What is a relational join?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Combining rows from two or more tables based on a related column.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "tables",
+          "combine"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-033",
+      "query_text": "What is precision in classification metrics?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Proportion of positive predictions that are actually correct.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "positive",
+          "predictions"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-034",
+      "query_text": "What is recall in classification metrics?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Proportion of actual positives correctly identified by a model.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "actual",
+          "positives"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-035",
+      "query_text": "What is Markdown?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A lightweight plain-text markup language for formatting documents.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "markup",
+          "formatting"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-036",
+      "query_text": "What is Python's pip?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "The standard package installer for Python.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "package",
+          "installer"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-037",
+      "query_text": "What is a virtual environment in Python?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "An isolated Python workspace with its own installed packages.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "isolated",
+          "dependencies"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-038",
+      "query_text": "What is SQLite?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A lightweight serverless embedded SQL database engine.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "embedded",
+          "database"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-039",
+      "query_text": "What is CORS?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "Cross-Origin Resource Sharing HTTP header mechanism.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "Cross-Origin",
+          "Resource",
+          "Sharing"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "SIMPLE-040",
+      "query_text": "What is semantic versioning?",
+      "expected_category": "SIMPLE",
+      "expected_capability": "fast_llm",
+      "expected_answer": "A versioning scheme using MAJOR.MINOR.PATCH numbers.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "major",
+          "minor",
+          "patch"
+        ]
+      },
+      "expected_constraints": {
+        "max_escalations": 1,
+        "requires_retrieval": false,
+        "requires_calculation": false
+      },
+      "evaluation_notes": "Single-turn factual question suitable for lightweight fast LLM."
+    },
+    {
+      "query_id": "CALC-001",
+      "query_text": "What is 245 + 378?",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "623",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          623
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-002",
+      "query_text": "Calculate 1450 - 689.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "761",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          761
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-003",
+      "query_text": "Compute 36 * 24.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "864",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          864
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-004",
+      "query_text": "Evaluate 1440 / 12.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "120",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          120
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-005",
+      "query_text": "What is (18 + 22) * 5?",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "200",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          200
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-006",
+      "query_text": "Calculate 2^10.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "1024",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          1024
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-007",
+      "query_text": "Compute sqrt(225) + 15.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "30",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          30
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-008",
+      "query_text": "Evaluate (100 - 28) / 9.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "8",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          8
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-009",
+      "query_text": "What is 17 * 19 + 7?",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "330",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          330
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-010",
+      "query_text": "Calculate 5000 / 25 * 3.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "600",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          600
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-011",
+      "query_text": "What is sqrt(625)?",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "25",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          25
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-012",
+      "query_text": "Compute (12 * 12) - (5 * 8).",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "104",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          104
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-013",
+      "query_text": "Evaluate 750 + 250 - 125.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "875",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          875
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-014",
+      "query_text": "What is 3^4 + 19?",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "100",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          100
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-015",
+      "query_text": "Calculate (90 + 30) / 4.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "30",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          30
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Exact deterministic arithmetic computation."
+    },
+    {
+      "query_id": "CALC-016",
+      "query_text": "Calculate 10% of 500.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "50",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          50.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-017",
+      "query_text": "Calculate 15% of 2400.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "360",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          360.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-018",
+      "query_text": "Calculate 20% of 850.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "170",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          170.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-019",
+      "query_text": "Calculate 25% of 1600.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "400",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          400.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-020",
+      "query_text": "Calculate 12% of 3000.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "360",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          360.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-021",
+      "query_text": "Calculate 5% of 12000.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "600",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          600.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-022",
+      "query_text": "Calculate 18% of 4000.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "720",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          720.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-023",
+      "query_text": "Calculate 30% of 900.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "270",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          270.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-024",
+      "query_text": "Calculate 8% of 2500.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "200",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          200.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-025",
+      "query_text": "Calculate 45% of 200.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "90",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          90.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Percentage computation validated by calculator tool."
+    },
+    {
+      "query_id": "CALC-026",
+      "query_text": "Calculate compound interest on 50000 at 8% for 3 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=12985.60, Total=62985.60",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          12985.6
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic compound interest calculation."
+    },
+    {
+      "query_id": "CALC-027",
+      "query_text": "Calculate compound interest on 10000 at 10% for 2 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=2100.00, Total=12100.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          2100.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic compound interest calculation."
+    },
+    {
+      "query_id": "CALC-028",
+      "query_text": "Calculate compound interest on 25000 at 6% for 4 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=6561.92, Total=31561.92",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          6561.92
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic compound interest calculation."
+    },
+    {
+      "query_id": "CALC-029",
+      "query_text": "Calculate compound interest on 100000 at 5% for 3 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=15762.50, Total=115762.50",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          15762.5
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic compound interest calculation."
+    },
+    {
+      "query_id": "CALC-030",
+      "query_text": "Calculate compound interest on 80000 at 7% for 2 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=11592.00, Total=91592.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          11592.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic compound interest calculation."
+    },
+    {
+      "query_id": "CALC-031",
+      "query_text": "Calculate simple interest on 20000 at 6% for 3 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=3600.00, Total=23600.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          3600.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic simple interest calculation."
+    },
+    {
+      "query_id": "CALC-032",
+      "query_text": "Calculate simple interest on 50000 at 8% for 2 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=8000.00, Total=58000.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          8000.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic simple interest calculation."
+    },
+    {
+      "query_id": "CALC-033",
+      "query_text": "Calculate simple interest on 15000 at 10% for 4 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=6000.00, Total=21000.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          6000.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic simple interest calculation."
+    },
+    {
+      "query_id": "CALC-034",
+      "query_text": "Calculate simple interest on 40000 at 5% for 5 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=10000.00, Total=50000.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          10000.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic simple interest calculation."
+    },
+    {
+      "query_id": "CALC-035",
+      "query_text": "Calculate simple interest on 75000 at 12% for 2 years.",
+      "expected_category": "CALCULATION",
+      "expected_capability": "calculator",
+      "expected_answer": "Interest=18000.00, Total=93000.00",
+      "evaluation_criteria": {
+        "expected_numbers": [
+          18000.0
+        ]
+      },
+      "expected_constraints": {
+        "requires_calculation": true
+      },
+      "evaluation_notes": "Deterministic simple interest calculation."
+    },
+    {
+      "query_id": "RAG-001",
+      "query_text": "What is the revenue mentioned in the uploaded financial report?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$18.4 million",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "18.4"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "financial_q3.txt",
+          "content": "In Q3 FY2026, Meridian Cloud reported total revenue of $18.4 million and net profit of $3.2 million. Inference expenditure fell by 38% after deploying adaptive model routing."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-002",
+      "query_text": "According to the uploaded security policy, how often must API keys rotate?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "Every 90 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "90"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "security_policy.txt",
+          "content": "Corporate Security Policy v4: Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all production SSH and admin consoles. API keys must rotate every 90 days."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-003",
+      "query_text": "What is the annual learning budget mentioned in the HR document?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$1,500",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "1,500"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "hr_handbook.txt",
+          "content": "Employee Benefits: Full-time staff receive 24 days of annual paid leave and an annual learning budget of $1,500. Core collaboration hours are 10:00 AM to 3:00 PM UTC."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-004",
+      "query_text": "What is the Priority-1 incident response time in the attached SLA document?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "15 minutes",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "15"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "sla_contract.txt",
+          "content": "Enterprise SLA Terms: Service uptime commitment is 99.95% monthly. Priority-1 incident response time is 15 minutes, with root-cause postmortems delivered within 48 hours."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-005",
+      "query_text": "Which vector index does the architecture memo specify?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "FAISS IndexFlatIP",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "architecture_memo.txt",
+          "content": "NeuroRoute Architecture Memo: The vector store uses FAISS IndexFlatIP with 384-dimensional normalized embeddings from all-MiniLM-L6-v2 and stores traces in SQLite."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-006",
+      "query_text": "What is the maximum PDF upload size in the release notes?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "5 MB",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "5 MB"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "release_notes.txt",
+          "content": "Release 2.4 Changelog: Added PDF upload parsing up to 5 MB, bounded escalation retries to max 2 attempts, and introduced P95 latency tracking."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-007",
+      "query_text": "How many participants completed the Trial Cohort B study?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "420 participants",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "420"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "clinical_summary.txt",
+          "content": "Trial Cohort B Summary: 420 participants completed the 12-week study. Adverse events occurred in 3.1% of the treatment arm compared with 2.9% in placebo."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-008",
+      "query_text": "What was the average port transit delay in Rotterdam according to the report?",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "4.2 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "4.2"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "supply_chain.txt",
+          "content": "Logistics Report: Port transit delays in Rotterdam averaged 4.2 days in October, prompting a 30% inventory buffer increase for European distribution hubs."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-009",
+      "query_text": "What is the revenue mentioned in the uploaded financial report? (Batch item 9)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$18.4 million",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "18.4"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "financial_q3.txt",
+          "content": "In Q3 FY2026, Meridian Cloud reported total revenue of $18.4 million and net profit of $3.2 million. Inference expenditure fell by 38% after deploying adaptive model routing."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-010",
+      "query_text": "According to the uploaded security policy, how often must API keys rotate? (Batch item 10)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "Every 90 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "90"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "security_policy.txt",
+          "content": "Corporate Security Policy v4: Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all production SSH and admin consoles. API keys must rotate every 90 days."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-011",
+      "query_text": "What is the annual learning budget mentioned in the HR document? (Batch item 11)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$1,500",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "1,500"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "hr_handbook.txt",
+          "content": "Employee Benefits: Full-time staff receive 24 days of annual paid leave and an annual learning budget of $1,500. Core collaboration hours are 10:00 AM to 3:00 PM UTC."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-012",
+      "query_text": "What is the Priority-1 incident response time in the attached SLA document? (Batch item 12)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "15 minutes",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "15"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "sla_contract.txt",
+          "content": "Enterprise SLA Terms: Service uptime commitment is 99.95% monthly. Priority-1 incident response time is 15 minutes, with root-cause postmortems delivered within 48 hours."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-013",
+      "query_text": "Which vector index does the architecture memo specify? (Batch item 13)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "FAISS IndexFlatIP",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "architecture_memo.txt",
+          "content": "NeuroRoute Architecture Memo: The vector store uses FAISS IndexFlatIP with 384-dimensional normalized embeddings from all-MiniLM-L6-v2 and stores traces in SQLite."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-014",
+      "query_text": "What is the maximum PDF upload size in the release notes? (Batch item 14)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "5 MB",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "5 MB"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "release_notes.txt",
+          "content": "Release 2.4 Changelog: Added PDF upload parsing up to 5 MB, bounded escalation retries to max 2 attempts, and introduced P95 latency tracking."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-015",
+      "query_text": "How many participants completed the Trial Cohort B study? (Batch item 15)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "420 participants",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "420"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "clinical_summary.txt",
+          "content": "Trial Cohort B Summary: 420 participants completed the 12-week study. Adverse events occurred in 3.1% of the treatment arm compared with 2.9% in placebo."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-016",
+      "query_text": "What was the average port transit delay in Rotterdam according to the report? (Batch item 16)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "4.2 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "4.2"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "supply_chain.txt",
+          "content": "Logistics Report: Port transit delays in Rotterdam averaged 4.2 days in October, prompting a 30% inventory buffer increase for European distribution hubs."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-017",
+      "query_text": "What is the revenue mentioned in the uploaded financial report? (Batch item 17)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$18.4 million",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "18.4"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "financial_q3.txt",
+          "content": "In Q3 FY2026, Meridian Cloud reported total revenue of $18.4 million and net profit of $3.2 million. Inference expenditure fell by 38% after deploying adaptive model routing."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-018",
+      "query_text": "According to the uploaded security policy, how often must API keys rotate? (Batch item 18)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "Every 90 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "90"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "security_policy.txt",
+          "content": "Corporate Security Policy v4: Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all production SSH and admin consoles. API keys must rotate every 90 days."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-019",
+      "query_text": "What is the annual learning budget mentioned in the HR document? (Batch item 19)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$1,500",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "1,500"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "hr_handbook.txt",
+          "content": "Employee Benefits: Full-time staff receive 24 days of annual paid leave and an annual learning budget of $1,500. Core collaboration hours are 10:00 AM to 3:00 PM UTC."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-020",
+      "query_text": "What is the Priority-1 incident response time in the attached SLA document? (Batch item 20)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "15 minutes",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "15"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "sla_contract.txt",
+          "content": "Enterprise SLA Terms: Service uptime commitment is 99.95% monthly. Priority-1 incident response time is 15 minutes, with root-cause postmortems delivered within 48 hours."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-021",
+      "query_text": "Which vector index does the architecture memo specify? (Batch item 21)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "FAISS IndexFlatIP",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "architecture_memo.txt",
+          "content": "NeuroRoute Architecture Memo: The vector store uses FAISS IndexFlatIP with 384-dimensional normalized embeddings from all-MiniLM-L6-v2 and stores traces in SQLite."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-022",
+      "query_text": "What is the maximum PDF upload size in the release notes? (Batch item 22)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "5 MB",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "5 MB"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "release_notes.txt",
+          "content": "Release 2.4 Changelog: Added PDF upload parsing up to 5 MB, bounded escalation retries to max 2 attempts, and introduced P95 latency tracking."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-023",
+      "query_text": "How many participants completed the Trial Cohort B study? (Batch item 23)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "420 participants",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "420"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "clinical_summary.txt",
+          "content": "Trial Cohort B Summary: 420 participants completed the 12-week study. Adverse events occurred in 3.1% of the treatment arm compared with 2.9% in placebo."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-024",
+      "query_text": "What was the average port transit delay in Rotterdam according to the report? (Batch item 24)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "4.2 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "4.2"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "supply_chain.txt",
+          "content": "Logistics Report: Port transit delays in Rotterdam averaged 4.2 days in October, prompting a 30% inventory buffer increase for European distribution hubs."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-025",
+      "query_text": "What is the revenue mentioned in the uploaded financial report? (Batch item 25)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$18.4 million",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "18.4"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "financial_q3.txt",
+          "content": "In Q3 FY2026, Meridian Cloud reported total revenue of $18.4 million and net profit of $3.2 million. Inference expenditure fell by 38% after deploying adaptive model routing."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-026",
+      "query_text": "According to the uploaded security policy, how often must API keys rotate? (Batch item 26)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "Every 90 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "90"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "security_policy.txt",
+          "content": "Corporate Security Policy v4: Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all production SSH and admin consoles. API keys must rotate every 90 days."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-027",
+      "query_text": "What is the annual learning budget mentioned in the HR document? (Batch item 27)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$1,500",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "1,500"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "hr_handbook.txt",
+          "content": "Employee Benefits: Full-time staff receive 24 days of annual paid leave and an annual learning budget of $1,500. Core collaboration hours are 10:00 AM to 3:00 PM UTC."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-028",
+      "query_text": "What is the Priority-1 incident response time in the attached SLA document? (Batch item 28)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "15 minutes",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "15"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "sla_contract.txt",
+          "content": "Enterprise SLA Terms: Service uptime commitment is 99.95% monthly. Priority-1 incident response time is 15 minutes, with root-cause postmortems delivered within 48 hours."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-029",
+      "query_text": "Which vector index does the architecture memo specify? (Batch item 29)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "FAISS IndexFlatIP",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "architecture_memo.txt",
+          "content": "NeuroRoute Architecture Memo: The vector store uses FAISS IndexFlatIP with 384-dimensional normalized embeddings from all-MiniLM-L6-v2 and stores traces in SQLite."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-030",
+      "query_text": "What is the maximum PDF upload size in the release notes? (Batch item 30)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "5 MB",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "5 MB"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "release_notes.txt",
+          "content": "Release 2.4 Changelog: Added PDF upload parsing up to 5 MB, bounded escalation retries to max 2 attempts, and introduced P95 latency tracking."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-031",
+      "query_text": "How many participants completed the Trial Cohort B study? (Batch item 31)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "420 participants",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "420"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "clinical_summary.txt",
+          "content": "Trial Cohort B Summary: 420 participants completed the 12-week study. Adverse events occurred in 3.1% of the treatment arm compared with 2.9% in placebo."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-032",
+      "query_text": "What was the average port transit delay in Rotterdam according to the report? (Batch item 32)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "4.2 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "4.2"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "supply_chain.txt",
+          "content": "Logistics Report: Port transit delays in Rotterdam averaged 4.2 days in October, prompting a 30% inventory buffer increase for European distribution hubs."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-033",
+      "query_text": "What is the revenue mentioned in the uploaded financial report? (Batch item 33)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$18.4 million",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "18.4"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "financial_q3.txt",
+          "content": "In Q3 FY2026, Meridian Cloud reported total revenue of $18.4 million and net profit of $3.2 million. Inference expenditure fell by 38% after deploying adaptive model routing."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-034",
+      "query_text": "According to the uploaded security policy, how often must API keys rotate? (Batch item 34)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "Every 90 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "90"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "security_policy.txt",
+          "content": "Corporate Security Policy v4: Passwords must be at least 14 characters. Multi-factor authentication is mandatory for all production SSH and admin consoles. API keys must rotate every 90 days."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-035",
+      "query_text": "What is the annual learning budget mentioned in the HR document? (Batch item 35)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "$1,500",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "1,500"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "hr_handbook.txt",
+          "content": "Employee Benefits: Full-time staff receive 24 days of annual paid leave and an annual learning budget of $1,500. Core collaboration hours are 10:00 AM to 3:00 PM UTC."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-036",
+      "query_text": "What is the Priority-1 incident response time in the attached SLA document? (Batch item 36)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "15 minutes",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "15"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "sla_contract.txt",
+          "content": "Enterprise SLA Terms: Service uptime commitment is 99.95% monthly. Priority-1 incident response time is 15 minutes, with root-cause postmortems delivered within 48 hours."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-037",
+      "query_text": "Which vector index does the architecture memo specify? (Batch item 37)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "FAISS IndexFlatIP",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "architecture_memo.txt",
+          "content": "NeuroRoute Architecture Memo: The vector store uses FAISS IndexFlatIP with 384-dimensional normalized embeddings from all-MiniLM-L6-v2 and stores traces in SQLite."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-038",
+      "query_text": "What is the maximum PDF upload size in the release notes? (Batch item 38)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "5 MB",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "5 MB"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "release_notes.txt",
+          "content": "Release 2.4 Changelog: Added PDF upload parsing up to 5 MB, bounded escalation retries to max 2 attempts, and introduced P95 latency tracking."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-039",
+      "query_text": "How many participants completed the Trial Cohort B study? (Batch item 39)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "420 participants",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "420"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "clinical_summary.txt",
+          "content": "Trial Cohort B Summary: 420 participants completed the 12-week study. Adverse events occurred in 3.1% of the treatment arm compared with 2.9% in placebo."
+        }
+      ]
+    },
+    {
+      "query_id": "RAG-040",
+      "query_text": "What was the average port transit delay in Rotterdam according to the report? (Batch item 40)",
+      "expected_category": "DOCUMENT_RETRIEVAL",
+      "expected_capability": "rag_pipeline",
+      "expected_answer": "4.2 days",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "4.2"
+        ]
+      },
+      "expected_constraints": {
+        "requires_retrieval": true
+      },
+      "evaluation_notes": "Source-grounded document retrieval query.",
+      "attachments": [
+        {
+          "filename": "supply_chain.txt",
+          "content": "Logistics Report: Port transit delays in Rotterdam averaged 4.2 days in October, prompting a 30% inventory buffer increase for European distribution hubs."
+        }
+      ]
+    },
+    {
+      "query_id": "COMPLEX-001",
+      "query_text": "Compare the limitations of modular monoliths versus microservices for an early-stage AI startup and recommend a strategy.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing monolith, microservices, latency.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "monolith",
+          "microservices"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-002",
+      "query_text": "Analyze the trade-offs between always invoking a frontier reasoning model versus dynamically routing queries across lightweight and capable models.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing cost, latency, routing.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cost",
+          "latency"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-003",
+      "query_text": "Evaluate how confidence calibration differs from heuristic confidence scoring in LLM pipelines and why uncalibrated scores can mislead escalation.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing heuristic, calibrated, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "heuristic",
+          "calibrated"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-004",
+      "query_text": "Compare rule-based query classifiers with trained TF-IDF or transformer classifiers in terms of latency, maintainability, and cold-start behavior.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing latency, classifier, training.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "latency",
+          "classifier"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-005",
+      "query_text": "Analyze why relying solely on LLM self-reported confidence is risky and design a multi-signal verification strategy for RAG and math tasks.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing grounding, verification, calculator.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "grounding",
+          "verification"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-006",
+      "query_text": "Compare exact vector search (FAISS IndexFlatIP) with approximate nearest neighbor indexes (HNSW/IVF) for small vs million-scale document corpora.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing FAISS, accuracy, scale.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-007",
+      "query_text": "Evaluate the risks of unbounded escalation loops in adaptive inference engines and explain how budget constraints prevent runaway API spend.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing budget, retry, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "budget",
+          "retry"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-008",
+      "query_text": "Compare fixed-pipeline baselines against adaptive routing systems across P95 latency, cost per query, and tail failure modes.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing P95, cost, baseline.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "P95",
+          "cost"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-009",
+      "query_text": "Analyze the trade-offs between deterministic AST math evaluation and LLM-generated arithmetic for financial calculations.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing deterministic, accuracy, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "deterministic",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-010",
+      "query_text": "Compare the limitations of modular monoliths versus microservices for an early-stage AI startup and recommend a strategy. Focus on scenario #10.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing monolith, microservices, latency.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "monolith",
+          "microservices"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-011",
+      "query_text": "Analyze the trade-offs between always invoking a frontier reasoning model versus dynamically routing queries across lightweight and capable models. Focus on scenario #11.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing cost, latency, routing.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cost",
+          "latency"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-012",
+      "query_text": "Evaluate how confidence calibration differs from heuristic confidence scoring in LLM pipelines and why uncalibrated scores can mislead escalation. Focus on scenario #12.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing heuristic, calibrated, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "heuristic",
+          "calibrated"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-013",
+      "query_text": "Compare rule-based query classifiers with trained TF-IDF or transformer classifiers in terms of latency, maintainability, and cold-start behavior. Focus on scenario #13.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing latency, classifier, training.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "latency",
+          "classifier"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-014",
+      "query_text": "Analyze why relying solely on LLM self-reported confidence is risky and design a multi-signal verification strategy for RAG and math tasks. Focus on scenario #14.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing grounding, verification, calculator.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "grounding",
+          "verification"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-015",
+      "query_text": "Compare exact vector search (FAISS IndexFlatIP) with approximate nearest neighbor indexes (HNSW/IVF) for small vs million-scale document corpora. Focus on scenario #15.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing FAISS, accuracy, scale.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-016",
+      "query_text": "Evaluate the risks of unbounded escalation loops in adaptive inference engines and explain how budget constraints prevent runaway API spend. Focus on scenario #16.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing budget, retry, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "budget",
+          "retry"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-017",
+      "query_text": "Compare fixed-pipeline baselines against adaptive routing systems across P95 latency, cost per query, and tail failure modes. Focus on scenario #17.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing P95, cost, baseline.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "P95",
+          "cost"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-018",
+      "query_text": "Analyze the trade-offs between deterministic AST math evaluation and LLM-generated arithmetic for financial calculations. Focus on scenario #18.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing deterministic, accuracy, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "deterministic",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-019",
+      "query_text": "Compare the limitations of modular monoliths versus microservices for an early-stage AI startup and recommend a strategy. Focus on scenario #19.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing monolith, microservices, latency.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "monolith",
+          "microservices"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-020",
+      "query_text": "Analyze the trade-offs between always invoking a frontier reasoning model versus dynamically routing queries across lightweight and capable models. Focus on scenario #20.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing cost, latency, routing.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cost",
+          "latency"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-021",
+      "query_text": "Evaluate how confidence calibration differs from heuristic confidence scoring in LLM pipelines and why uncalibrated scores can mislead escalation. Focus on scenario #21.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing heuristic, calibrated, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "heuristic",
+          "calibrated"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-022",
+      "query_text": "Compare rule-based query classifiers with trained TF-IDF or transformer classifiers in terms of latency, maintainability, and cold-start behavior. Focus on scenario #22.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing latency, classifier, training.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "latency",
+          "classifier"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-023",
+      "query_text": "Analyze why relying solely on LLM self-reported confidence is risky and design a multi-signal verification strategy for RAG and math tasks. Focus on scenario #23.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing grounding, verification, calculator.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "grounding",
+          "verification"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-024",
+      "query_text": "Compare exact vector search (FAISS IndexFlatIP) with approximate nearest neighbor indexes (HNSW/IVF) for small vs million-scale document corpora. Focus on scenario #24.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing FAISS, accuracy, scale.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-025",
+      "query_text": "Evaluate the risks of unbounded escalation loops in adaptive inference engines and explain how budget constraints prevent runaway API spend. Focus on scenario #25.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing budget, retry, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "budget",
+          "retry"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-026",
+      "query_text": "Compare fixed-pipeline baselines against adaptive routing systems across P95 latency, cost per query, and tail failure modes. Focus on scenario #26.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing P95, cost, baseline.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "P95",
+          "cost"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-027",
+      "query_text": "Analyze the trade-offs between deterministic AST math evaluation and LLM-generated arithmetic for financial calculations. Focus on scenario #27.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing deterministic, accuracy, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "deterministic",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-028",
+      "query_text": "Compare the limitations of modular monoliths versus microservices for an early-stage AI startup and recommend a strategy. Focus on scenario #28.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing monolith, microservices, latency.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "monolith",
+          "microservices"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-029",
+      "query_text": "Analyze the trade-offs between always invoking a frontier reasoning model versus dynamically routing queries across lightweight and capable models. Focus on scenario #29.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing cost, latency, routing.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cost",
+          "latency"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-030",
+      "query_text": "Evaluate how confidence calibration differs from heuristic confidence scoring in LLM pipelines and why uncalibrated scores can mislead escalation. Focus on scenario #30.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing heuristic, calibrated, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "heuristic",
+          "calibrated"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-031",
+      "query_text": "Compare rule-based query classifiers with trained TF-IDF or transformer classifiers in terms of latency, maintainability, and cold-start behavior. Focus on scenario #31.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing latency, classifier, training.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "latency",
+          "classifier"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-032",
+      "query_text": "Analyze why relying solely on LLM self-reported confidence is risky and design a multi-signal verification strategy for RAG and math tasks. Focus on scenario #32.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing grounding, verification, calculator.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "grounding",
+          "verification"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-033",
+      "query_text": "Compare exact vector search (FAISS IndexFlatIP) with approximate nearest neighbor indexes (HNSW/IVF) for small vs million-scale document corpora. Focus on scenario #33.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing FAISS, accuracy, scale.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-034",
+      "query_text": "Evaluate the risks of unbounded escalation loops in adaptive inference engines and explain how budget constraints prevent runaway API spend. Focus on scenario #34.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing budget, retry, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "budget",
+          "retry"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-035",
+      "query_text": "Compare fixed-pipeline baselines against adaptive routing systems across P95 latency, cost per query, and tail failure modes. Focus on scenario #35.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing P95, cost, baseline.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "P95",
+          "cost"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-036",
+      "query_text": "Analyze the trade-offs between deterministic AST math evaluation and LLM-generated arithmetic for financial calculations. Focus on scenario #36.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing deterministic, accuracy, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "deterministic",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-037",
+      "query_text": "Compare the limitations of modular monoliths versus microservices for an early-stage AI startup and recommend a strategy. Focus on scenario #37.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing monolith, microservices, latency.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "monolith",
+          "microservices"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-038",
+      "query_text": "Analyze the trade-offs between always invoking a frontier reasoning model versus dynamically routing queries across lightweight and capable models. Focus on scenario #38.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing cost, latency, routing.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "cost",
+          "latency"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-039",
+      "query_text": "Evaluate how confidence calibration differs from heuristic confidence scoring in LLM pipelines and why uncalibrated scores can mislead escalation. Focus on scenario #39.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing heuristic, calibrated, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "heuristic",
+          "calibrated"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-040",
+      "query_text": "Compare rule-based query classifiers with trained TF-IDF or transformer classifiers in terms of latency, maintainability, and cold-start behavior. Focus on scenario #40.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing latency, classifier, training.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "latency",
+          "classifier"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-041",
+      "query_text": "Analyze why relying solely on LLM self-reported confidence is risky and design a multi-signal verification strategy for RAG and math tasks. Focus on scenario #41.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing grounding, verification, calculator.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "grounding",
+          "verification"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-042",
+      "query_text": "Compare exact vector search (FAISS IndexFlatIP) with approximate nearest neighbor indexes (HNSW/IVF) for small vs million-scale document corpora. Focus on scenario #42.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing FAISS, accuracy, scale.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "FAISS",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-043",
+      "query_text": "Evaluate the risks of unbounded escalation loops in adaptive inference engines and explain how budget constraints prevent runaway API spend. Focus on scenario #43.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing budget, retry, escalation.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "budget",
+          "retry"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-044",
+      "query_text": "Compare fixed-pipeline baselines against adaptive routing systems across P95 latency, cost per query, and tail failure modes. Focus on scenario #44.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing P95, cost, baseline.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "P95",
+          "cost"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "COMPLEX-045",
+      "query_text": "Analyze the trade-offs between deterministic AST math evaluation and LLM-generated arithmetic for financial calculations. Focus on scenario #45.",
+      "expected_category": "COMPLEX_REASONING",
+      "expected_capability": "advanced_llm",
+      "expected_answer": "Structured trade-off analysis addressing deterministic, accuracy, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "deterministic",
+          "accuracy"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Multi-factor analysis requiring stronger reasoning capability."
+    },
+    {
+      "query_id": "VERIFY-001",
+      "query_text": "Verify whether the Pythagorean theorem applies to non-right triangles and explain the Law of Cosines correction.",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering right, Cosines.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "right"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-002",
+      "query_text": "Double check whether HTTP GET requests should be used to mutate server state in REST APIs and explain idempotency.",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering GET, idempotent.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "GET"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-003",
+      "query_text": "Confirm whether SQLite supports foreign key constraints by default or requires PRAGMA foreign_keys = ON.",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering PRAGMA, foreign_keys.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "PRAGMA"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-004",
+      "query_text": "Verify whether SHA-256 is an encryption algorithm or a cryptographic hash function and explain the difference.",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering hash, irreversible.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "hash"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-005",
+      "query_text": "Fact check whether Python's built-in eval() is safe to run on untrusted user math input.",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering unsafe, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unsafe"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-006",
+      "query_text": "Verify whether the Pythagorean theorem applies to non-right triangles and explain the Law of Cosines correction. (Verification check #6)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering right, Cosines.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "right"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-007",
+      "query_text": "Double check whether HTTP GET requests should be used to mutate server state in REST APIs and explain idempotency. (Verification check #7)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering GET, idempotent.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "GET"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-008",
+      "query_text": "Confirm whether SQLite supports foreign key constraints by default or requires PRAGMA foreign_keys = ON. (Verification check #8)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering PRAGMA, foreign_keys.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "PRAGMA"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-009",
+      "query_text": "Verify whether SHA-256 is an encryption algorithm or a cryptographic hash function and explain the difference. (Verification check #9)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering hash, irreversible.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "hash"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-010",
+      "query_text": "Fact check whether Python's built-in eval() is safe to run on untrusted user math input. (Verification check #10)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering unsafe, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unsafe"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-011",
+      "query_text": "Verify whether the Pythagorean theorem applies to non-right triangles and explain the Law of Cosines correction. (Verification check #11)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering right, Cosines.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "right"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-012",
+      "query_text": "Double check whether HTTP GET requests should be used to mutate server state in REST APIs and explain idempotency. (Verification check #12)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering GET, idempotent.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "GET"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-013",
+      "query_text": "Confirm whether SQLite supports foreign key constraints by default or requires PRAGMA foreign_keys = ON. (Verification check #13)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering PRAGMA, foreign_keys.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "PRAGMA"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-014",
+      "query_text": "Verify whether SHA-256 is an encryption algorithm or a cryptographic hash function and explain the difference. (Verification check #14)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering hash, irreversible.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "hash"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-015",
+      "query_text": "Fact check whether Python's built-in eval() is safe to run on untrusted user math input. (Verification check #15)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering unsafe, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unsafe"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-016",
+      "query_text": "Verify whether the Pythagorean theorem applies to non-right triangles and explain the Law of Cosines correction. (Verification check #16)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering right, Cosines.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "right"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-017",
+      "query_text": "Double check whether HTTP GET requests should be used to mutate server state in REST APIs and explain idempotency. (Verification check #17)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering GET, idempotent.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "GET"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-018",
+      "query_text": "Confirm whether SQLite supports foreign key constraints by default or requires PRAGMA foreign_keys = ON. (Verification check #18)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering PRAGMA, foreign_keys.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "PRAGMA"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-019",
+      "query_text": "Verify whether SHA-256 is an encryption algorithm or a cryptographic hash function and explain the difference. (Verification check #19)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering hash, irreversible.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "hash"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    },
+    {
+      "query_id": "VERIFY-020",
+      "query_text": "Fact check whether Python's built-in eval() is safe to run on untrusted user math input. (Verification check #20)",
+      "expected_category": "VERIFICATION_REQUIRED",
+      "expected_capability": "verifier",
+      "expected_answer": "Verified explanation covering unsafe, AST.",
+      "evaluation_criteria": {
+        "required_keywords": [
+          "unsafe"
+        ]
+      },
+      "expected_constraints": {
+        "requires_verification": true
+      },
+      "evaluation_notes": "Explicit verification request."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+# Initial NeuroRoute Routing Policy Configuration
+# Dynamic routing uses query characteristics, component availability, and resource budgets.
+
+routing:
+  SIMPLE:
+    preferred_pipeline:
+      - fast_llm
+      - verifier
+    escalation_pipeline:
+      - advanced_llm
+      - verifier
+    max_escalations: 1
+    verification_required: false
+
+  CALCULATION:
+    preferred_pipeline:
+      - calculator
+      - fast_llm
+      - verifier
+    escalation_pipeline:
+      - calculator
+      - advanced_llm
+      - verifier
+    max_escalations: 1
+    verification_required: true
+
+  DOCUMENT_RETRIEVAL:
+    preferred_pipeline:
+      - rag_pipeline
+      - fast_llm
+      - verifier
+    escalation_pipeline:
+      - rag_pipeline
+      - advanced_llm
+      - verifier
+    max_escalations: 1
+    verification_required: true
+
+  COMPLEX_REASONING:
+    preferred_pipeline:
+      - advanced_llm
+      - verifier
+    escalation_pipeline:
+      - advanced_llm
+      - verifier
+    max_escalations: 1
+    verification_required: true
+
+  VERIFICATION_REQUIRED:
+    preferred_pipeline:
+      - fast_llm
+      - verifier
+    escalation_pipeline:
+      - advanced_llm
+      - verifier
+    max_escalations: 2
+    verification_required: true

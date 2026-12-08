@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "checks": [
+    "What is the capital of Japan?",
+    "What is 15% of 2400?",
+    "Calculate compound interest on 100000 at 12% annually, compounded monthly for 6 months. Show the formula.",
+    "Calculate the average of 10, 20 and 30.",
+    "Summarize the attached report.",
+    "According to the attached report, when does Project Orion launch and who leads it?",
+    "Design a university document architecture and compare privacy, latency, and cost.",
+    "Verify whether this syllogism is valid: all roses are plants, all trees are plants, so all trees are roses.",
+    "Verify the roots of x²=x.",
+    "Design a provider recovery strategy and compare architectural trade-offs.",
+    "Verify that the architecture meets the stated constraints in this verifier timeout test.",
+    "What is the capital of Japan?"
+  ],
+  "layouts": [
+    {
+      "width": 390,
+      "page": "Query & Trace"
+    },
+    {
+      "width": 390,
+      "page": "Analytics"
+    },
+    {
+      "width": 390,
+      "page": "Benchmark"
+    },
+    {
+      "width": 768,
+      "page": "Query & Trace"
+    },
+    {
+      "width": 768,
+      "page": "Analytics"
+    },
+    {
+      "width": 768,
+      "page": "Benchmark"
+    },
+    {
+      "width": 1280,
+      "page": "Query & Trace"
+    },
+    {
+      "width": 1280,
+      "page": "Analytics"
+    },
+    {
+      "width": 1280,
+      "page": "Benchmark"
+    },
+    {
+      "width": 1440,
+      "page": "Query & Trace"
+    },
+    {
+      "width": 1440,
+      "page": "Analytics"
+    },
+    {
+      "width": 1440,
+      "page": "Benchmark"
+    }
+  ],
+  "screenshots": [
+    "screenshots/query-workspace.png",
+    "screenshots/execution-details.png",
+    "screenshots/financial-working.png",
+    "screenshots/document-grounded.png",
+    "screenshots/analytics.png",
+    "screenshots/benchmark.png"
+  ],
+  "consoleErrors": [],
+  "networkErrors": [
+    {
+      "url": "http://127.0.0.1:60428/api/query",
+      "status": 502
+    }
+  ]
+}

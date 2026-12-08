@@ -1,0 +1,62 @@
+{
+  "SIMPLE": [
+    "Name the inventor commonly credited with dynamite",
+    "Give the chemical symbol for tungsten",
+    "State the capital of Kyrgyzstan",
+    "Define the term endorheic basin",
+    "Who wrote The Left Hand of Darkness",
+    "Name a flightless bird native to New Zealand",
+    "Identify the largest moon orbiting Neptune",
+    "What is the official language of Suriname",
+    "Which organ produces bile",
+    "Name the geometric shape with seven sides"
+  ],
+  "CALCULATION": [
+    "Calculate 17 percent of 815",
+    "Compute the sum of 667 and 892",
+    "Find the product of 83 and 71",
+    "What is 388 / 4",
+    "Find the average of 43, 57, and 98",
+    "What is the square root of 1369",
+    "Calculate simple interest on 8110 at 9 percent over 3 years",
+    "Apply a 13 percent discount to a price of 430",
+    "Compute 22 ^ 3",
+    "Find the ratio of 350 to 875"
+  ],
+  "DOCUMENT_RETRIEVAL": [
+    "Extract the renewal date from the file",
+    "Which editor is named in the attached report",
+    "According to the uploaded document who signs changes",
+    "Quote the paragraph on exports from the excerpt",
+    "Summarize the overview in this document",
+    "Identify the approved destination mentioned in the paper",
+    "List the declared access roles in the attached PDF",
+    "Locate the dataset owner from the attached policy file",
+    "Who paid the fee in the report",
+    "Extract the checkpoint from the uploaded research excerpt"
+  ],
+  "COMPLEX_REASONING": [
+    "Design a low-latency archive for university documents while protecting student privacy",
+    "Compare the trade-offs of two cold-chain strategies for remote clinics",
+    "Justify an evacuation transport plan for a flood-prone neighborhood",
+    "Analyze the implications of replacing universal subsidies with targeted vouchers",
+    "Recommend a strategy to reduce churn in an apprenticeship program",
+    "Differentiate caching strategies for rapidly changing flood forecasts",
+    "Design a quality audit for multilingual survey responses",
+    "Critique a plan to replace paper notices with an app",
+    "Explain when correlation misleads policy teams, and justify a better evaluation strategy",
+    "Evaluate the trade-offs between redundancy and shipping weight"
+  ],
+  "VERIFICATION_REQUIRED": [
+    "Verify whether all prime numbers are odd",
+    "Fact-check the claim that Mount Kilimanjaro is in Kenya",
+    "Confirm whether a bat is a bird",
+    "Is it true that a lunar eclipse happens every month",
+    "Validate the claim that the Danube flows into the Baltic Sea",
+    "Double-check whether Iceland is an EU member",
+    "Verify whether octopuses have blue blood",
+    "Confirm whether light travels faster in water than in vacuum",
+    "Fact-check the claim that a neutron has positive electric charge",
+    "Is it true that Greenland and Iceland share a land border"
+  ]
+}

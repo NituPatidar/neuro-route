@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "checks": [
+    "What is the capital of Japan?",
+    "What is 15% of 2400?",
+    "Calculate compound interest on 100000 at 12% annually, compounded monthly for 6 months. Show the formula.",
+    "Calculate the average of 10, 20 and 30.",
+    "Summarize the attached report.",
+    "According to the attached report, when does Project Orion launch and who leads it?",
+    "Design a university document architecture and compare privacy, latency, and cost.",
+    "Verify whether this syllogism is valid: all roses are plants, all trees are plants, so all trees are roses.",
+    "Verify the roots of x²=x.",
+    "Design a provider recovery strategy and compare architectural trade-offs.",
+    "Verify that the architecture meets the stated constraints in this verifier timeout test."
+  ],
+  "screenshots": [
+    "../../submission/screenshots/financial-working.png",
+    "../../submission/screenshots/analytics.png",
+    "../../submission/screenshots/benchmark.png",
+    "../../submission/screenshots/mobile-query.png"
+  ],
+  "consoleErrors": [],
+  "networkErrors": [
+    {
+      "url": "http://127.0.0.1:53617/api/query",
+      "status": 502
+    }
+  ]
+}
